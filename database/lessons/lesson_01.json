@@ -1,0 +1,17 @@
+
+{
+    "lesson_number": 1,
+    "book": "Minna no Nihongo Shokyu I",
+    "edition": "Second Edition",
+    "title": "Lesson 1",
+    "sections": {
+        "introduction": {
+            "description": "Introduction to basic Japanese self-identification."
+        },
+        "vocabulary": [],
+        "grammar": [],
+        "examples": [],
+        "exercises": [],
+        "answers": []
+    }
+}
